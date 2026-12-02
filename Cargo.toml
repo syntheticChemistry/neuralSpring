@@ -9,7 +9,7 @@ members = [
 ]
 
 [workspace.dependencies]
-barracuda = { path = "../../primals/barraCuda/crates/barracuda", default-features = false, features = [
+barracuda = { path = "../../ecoPrimals/barraCuda/crates/barracuda", default-features = false, features = [
     "gpu",
     "domain-nn",
     "domain-esn",
